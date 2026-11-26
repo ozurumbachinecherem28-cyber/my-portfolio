@@ -50,7 +50,20 @@
   footer{padding:40px 0;border-top:1px solid #ffffff12;text-align:center;color:var(--muted);
     font-family:var(--mono);font-size:.82rem;}
 
-  @media(max-width:800px){ .nav-links{display:none;} }
+  @media(max-width:800px){
+    .nav-links{gap:16px;font-size:.82rem;}
+    main{padding:52px 0;}
+  }
+  @media(max-width:560px){
+    .wrap{padding-left:18px;padding-right:18px;}
+    nav.wrap{height:auto;min-height:72px;flex-wrap:wrap;justify-content:center;gap:8px;padding-top:12px;padding-bottom:12px;}
+    .brand{width:100%;text-align:center;}
+    .nav-links{width:100%;justify-content:center;flex-wrap:wrap;gap:8px 18px;font-size:.78rem;}
+    main{padding:38px 0;}
+    h1{font-size:1.7rem;margin-bottom:32px;}
+    .tool-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));}
+    footer{padding:28px 18px;}
+  }
 </style>
 </head>
 <body>

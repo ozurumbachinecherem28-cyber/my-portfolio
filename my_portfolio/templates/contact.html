@@ -58,7 +58,19 @@
 
   @media(max-width:800px){
     .contact-grid{grid-template-columns:1fr;}
-    .nav-links{display:none;}
+    .nav-links{gap:16px;font-size:.82rem;}
+    main{padding:52px 0;}
+  }
+  @media(max-width:560px){
+    .wrap{padding-left:18px;padding-right:18px;}
+    nav.wrap{height:auto;min-height:72px;flex-wrap:wrap;justify-content:center;gap:8px;padding-top:12px;padding-bottom:12px;}
+    .brand{width:100%;text-align:center;}
+    .nav-links{width:100%;justify-content:center;flex-wrap:wrap;gap:8px 18px;font-size:.78rem;}
+    main{padding:38px 0;}
+    h1{font-size:1.7rem;}
+    .lede{margin-bottom:30px;}
+    .info-card .val{overflow-wrap:anywhere;}
+    footer{padding:28px 18px;}
   }
 </style>
 </head>
