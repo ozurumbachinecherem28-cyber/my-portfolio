@@ -106,7 +106,7 @@
 
 <header>
   <nav class="wrap">
-    <a href="{% url 'home' %}" class="brand">martins<span>@dev</span></a>
+    <a href="{% url 'home' %}" class="brand" target="_blank">martins<span>@dev</span></a>
     <div class="nav-links">
       <a href="{% url 'home' %}" class="active">Home</a>
       <a href="{% url 'about' %}">About</a>
@@ -144,9 +144,10 @@
     </div>
 
     <img id="drag-img"
-         src="{% static 'image/profilepic.jpeg' %}" alt="Martins"
+         src="{% static 'image/photo 1.png' %}" alt="Martins"
          class="floating"
-         style="width:120px; height:120px; object-fit:cover; position:absolute; top:-40px; right:24px; cursor:grab; z-index:10;"
+         style="width:120px; height:120px; object-fit:cover; position:absolute; top:-0.2px; right:24px; cursor:grab; z-index:10;"
+    >
   </div>
 </section>
 
@@ -163,21 +164,21 @@
   <div class="grid3">
     <div class="card">
       <div class="tag">DJANGO · PYTHON</div>
-      <h3>Smart Transport Booking System</h3>
-      <p>Full booking engine with a custom class hierarchy, retry/timer decorators, a context manager, generators, and pandas-powered analytics on route data.</p>
-      <a href="{% url 'blog' %}">Read case study →</a>
+      <h3>Smart Public Transport &amp; Fare System</h3>
+      <p>A group project exploring public transport booking and fare calculation across routes.</p>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/group_project-G4" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
     </div>
     <div class="card">
-      <div class="tag">DJANGO · CRUD</div>
-      <h3>Django Todo Application</h3>
-      <p>Task manager built with Django's template inheritance, named URLs, and form handling — including CSRF-safe submissions.</p>
-      <a href="{% url 'blog' %}">Read case study →</a>
+      <div class="tag">DJANGO REST · POSTGRESQL</div>
+      <h3>Streamflix</h3>
+      <p>A rights-aware streaming platform backend with a searchable movie catalog, JWT authentication, watchlists, viewing progress, and signed download links.</p>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/Streamflix-app" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
     </div>
     <div class="card">
-      <div class="tag">PYTHON · CLI</div>
-      <h3>CSV Data Analyzer</h3>
-      <p>Command-line tool that parses arguments, detects numeric fields, generates statistics, and exports clean JSON reports.</p>
-      <a href="{% url 'blog' %}">Read case study →</a>
+      <div class="tag">DJANGO · TASK MANAGEMENT</div>
+      <h3>Django Task Manager</h3>
+      <p>A task management app with account registration, sign-in, and tools to create and update tasks.</p>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/first-django-project" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
     </div>
   </div>
 </section>

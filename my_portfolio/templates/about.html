@@ -2,9 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  </div>
-<div id="live-status" style="font-family: monospace; color: #10b981; margin-bottom: 10px;">
-  <span id="greeting"></span> · <span id="clock"></span> </div>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About — Martins</title>
@@ -72,7 +69,11 @@
     .nav-links{display:none;}
   }
   .avatar-circle{
-  overflow: hidden; /* keeps the image clipped to the circle shape */
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  margin:0 auto 16px;
+  overflow:hidden;
 }
 
 .avatar-img{
@@ -87,7 +88,7 @@
 
 <header>
   <nav class="wrap">
-    <a href="home.html" class="brand">martins<span>@dev</span></a>
+    <a href="{% url 'home' %}" class="brand" target="_blank">martins<span>@dev</span></a>
     <div class="nav-links">
       <a href="{% url 'home' %}">Home</a>
       <a href="{% url 'about' %}">About</a>
@@ -98,6 +99,10 @@
   </nav>
 </header>
 
+<div id="live-status" style="font-family: monospace; color: #10b981; margin-bottom: 10px;">
+  <span id="greeting"></span> · <span id="clock"></span>
+</div>
+
 <main class="wrap">
   <div class="section-label">The developer behind the code</div>
   <h1>About Me</h1>
@@ -105,7 +110,7 @@
   <div class="about-grid">
     <div class="photo-card">
       <div class="avatar-circle">
-      <img src="{% static 'image/profilepic.jpeg' %}" alt="Martins" class="avatar-img">
+        <img src="{% static 'image/photo 1.png' %}" alt="Martins" class="avatar-img">
       </div>
         <h3>Martins</h3>
       <div class="loc">📍 Aba, Abia State, Nigeria</div>
@@ -141,6 +146,7 @@
         <div class="t-title">Python Fundamentals & OOP</div>
         <div class="t-desc">Structured coding practice — CSV Data Analyzer CLI tool, class hierarchies, inheritance vs. composition, and a transport fare calculation system.</div>
       </div>
+     
     </div>
     <div class="t-item">
       <div class="t-date">Ongoing</div>

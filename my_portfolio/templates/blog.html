@@ -2,8 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <div id="live-status" style="font-family: monospace; color: #10b981; margin-bottom: 10px;">
-  <span id="greeting"></span> · <span id="clock"></span> </div>
   <meta charset="UTF-8">
   <title>Blog · martins@dev</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -119,7 +117,7 @@
 <body>
 
   <nav>
-    <div class="logo">martins<span>@dev</span></div>
+    <a href="{% url 'home' %}" class="logo" target="_blank">martins<span>@dev</span></a>
     <ul class="nav-links">
       <li><a href="{% url 'home' %}">Home</a></li>
       <li><a href="{% url 'about' %}">About</a></li>
@@ -129,30 +127,45 @@
     </ul>
   </nav>
 
+  <div id="live-status" style="font-family: monospace; color: #10b981; margin-bottom: 10px;">
+    <span id="greeting"></span> · <span id="clock"></span>
+  </div>
+
   <div class="container">
     <div class="page-title">cat blog/posts.log</div>
     <h1>Notes from the <span>terminal</span></h1>
 
     <div class="post-card">
       <div class="post-meta">
-        <span class="tag">Django</span> July 10, 2026
+        <span class="tag">Django REST</span> October 3, 2026
       </div>
-      <div class="post-title">Fixing the "Page Not Found" URL trap in Django</div>
+      <div class="post-title">Building Streamflix: a rights-aware streaming platform API</div>
       <div class="post-excerpt">
-        A common mistake when linking pages in templates — and why {% templatetag openblock %} url {% templatetag closeblock %} beats hardcoded href paths every time.
+        Streamflix combines a searchable movie catalog with JWT-protected watchlists and viewing progress, plus signed download links. The Django REST Framework backend is designed to host only public-domain, Creative Commons, or otherwise properly licensed content.
       </div>
-      <a href="#" class="read-more">Read more</a>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/Streamflix-app" class="read-more" target="_blank" rel="noopener noreferrer">Explore Streamflix on GitHub</a>
     </div>
 
     <div class="post-card">
       <div class="post-meta">
         <span class="tag">Python</span> June 28, 2026
       </div>
-      <div class="post-title">Building a Smart Transport Booking System with OOP</div>
+      <div class="post-title">Building a Smart Public Transport &amp; Fare System</div>
       <div class="post-excerpt">
-        How I used custom exceptions, decorators, and context managers to model a real-world booking flow between Aba, Umuahia, and Owerri.
+        A group project exploring public transport booking and fare calculation across routes.
       </div>
-      <a href="#" class="read-more">Read more</a>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/group_project-G4" class="read-more" target="_blank" rel="noopener noreferrer">Explore the transport project on GitHub</a>
+    </div>
+
+    <div class="post-card">
+      <div class="post-meta">
+        <span class="tag">Django</span> July 5, 2026
+      </div>
+      <div class="post-title">Building a task manager with Django</div>
+      <div class="post-excerpt">
+        A Django task management app with account registration, sign-in, and task creation and updates.
+      </div>
+      <a href="https://github.com/ozurumbachinecherem28-cyber/first-django-project" class="read-more" target="_blank" rel="noopener noreferrer">Explore the task manager on GitHub</a>
     </div>
 
     <div class="post-card">
